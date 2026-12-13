@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pocket Arcade · Rubina</title>
+<meta name="description" content="Play three small puzzles from Rubina. Daily boards, local bests and shareable scores.">
+<meta name="theme-color" content="#151029">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#392564,transparent 68%),#100d20;min-height:100vh;color:#f9f4ff;font:16px/1.5 system-ui,sans-serif}
+main{margin:auto;width:min(94%,800px);padding:18px 0 40px}header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}header,footer{padding:10px 2px;font-size:14px}header{color:#ddd0ff;font-weight:700}a{color:#85f1d6;text-underline-offset:4px}img{width:100%;display:block;margin:8px 0 18px}button{font:inherit;font-weight:700;background:#352952;color:inherit;border:1px solid #614b87;min-height:46px;padding:8px 13px;border-radius:14px;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #ffdf7c;outline-offset:3px}button:hover:enabled{border-color:#85f1d6}button:active:enabled{transform:scale(.96)}button[aria-pressed=true],#share{background:#85f1d6;color:#10172c}nav{flex-wrap:nowrap}nav button{flex:1;padding:8px 3px;font-size:clamp(13px,3vw,16px)}
+article{background:#1b1531;border:1px solid #483767;border-radius:24px;margin:14px 0;padding:clamp(14px,3vw,26px);box-shadow:0 18px 60px #08041347}
+h1{margin:0;font-size:clamp(21px,4vw,29px)}p{color:#dacfea;margin:8px 0}#meta{color:#ffdf7c;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums}
+#board{display:grid;gap:7px;margin:20px auto 12px;width:min(100%,360px)}#board button{min-height:0;aspect-ratio:1;padding:0;font-size:clamp(20px,6vw,35px);position:relative;transition:background .18s,transform .15s}
+#board .lit{color:#271a39;background:#ffdf7c;box-shadow:inset 0 -5px #f6b568}#board .pair{background:#85f1d6;color:#121634}#board .face{background:#d4bcff;color:#201537}#board .wall{background:repeating-linear-gradient(45deg,#2e2345 0 5px,#211933 5px 10px);border-color:transparent}#board .ship{background:#be9bff;color:#201537}#board .goal{color:#ffdf7c}#board button:disabled{opacity:1;cursor:default}
+#arrows{display:flex;justify-content:center;gap:7px}#arrows button{min-width:48px;font-size:21px}#msg{text-align:center;color:#85f1d6;font-weight:700;min-height:26px}#tools{justify-content:center}#tools button{font-size:14px}#copy{width:100%;padding:10px;font:inherit}small{color:#b9aecf}footer a{padding:8px 0}
+[hidden]{display:none!important}@media(prefers-reduced-motion:no-preference){.lit,.face,.pair,.ship{animation:pop .21s ease-out}@keyframes pop{50%{transform:scale(.9) rotate(-3deg)}}.won{animation:wave .4s ease}@keyframes wave{50%{transform:translateY(-5px)}}}
+</style>
+<main>
+<header><a href="https://github.com/itzmeRubinaM">@itzmeRubinaM</a><span id="date"></span></header>
+<img src="arcade.svg" alt="Rubina's Pocket Arcade">
+<nav aria-label="Pick a game"><button>Star Switch</button><button>Twin Moons</button><button>Moon Mail</button></nav>
+<article>
+<div class="row"><h1 id="title"></h1><span id="meta"></span></div>
+<p id="help"></p>
+<div id="board" role="group" aria-label="Puzzle board" aria-describedby="help"></div>
+<div id="arrows" hidden><button aria-label="Slide left">←</button><button aria-label="Slide up">↑</button><button aria-label="Slide down">↓</button><button aria-label="Slide right">→</button></div>
+<p id="msg" role="status"></p>
+<div class="row" id="tools"><button id="retry">Restart</button><button id="daily">Daily</button><button id="new">Shuffle</button><button id="share" hidden>Copy result</button></div>
+<textarea id="copy" aria-label="Result to share" hidden readonly></textarea>
+</article>
+<small>Daily boards change at midnight UTC. Lower scores win. Best scores stay in this browser. Shuffle starts a practice round.</small>
+<footer><a href="https://github.com/itzmeRubinaM">Follow Rubina on GitHub</a><a href="https://github.com/itzmeRubinaM/itzmeRubinaM/tree/main/docs">Explore the code ↗</a></footer>
+</main><script src="games.js"></script><script src="play.js"></script></html>

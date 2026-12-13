@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="255" viewBox="0 0 960 255" role="img" aria-labelledby="title">
+<title id="title">Rubina's Pocket Arcade. A lilac space cat and a mint moon sprite under a shower of stars.</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".6"><stop stop-color="#14112c"/><stop offset="1" stop-color="#39266e"/></linearGradient>
+<linearGradient id="fur" x2=".15" y2="1"><stop stop-color="#f5dfff"/><stop offset="1" stop-color="#a58aff"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#e6ceff" opacity=".12"/></pattern>
+<path id="spark" d="M0 -14Q1 -1 12 0Q1 1 0 14Q-1 1 -12 0Q-1 -1 0 -14" fill="#ffdf7c"/>
+</defs>
+<rect width="960" height="255" rx="30" fill="url(#sky)"/><rect width="960" height="255" rx="30" fill="url(#dots)"/>
+<g fill="none" stroke="#9a7bf5" opacity=".38"><circle cx="737" cy="144" r="104"/><circle cx="737" cy="144" r="143"/><ellipse cx="737" cy="144" rx="213" ry="50" transform="rotate(-15 737 144)"/></g>
+<g font-family="Verdana,Arial,sans-serif" font-weight="bold">
+<text x="50" y="64" font-size="19" letter-spacing="4" fill="#85f1d6">RUBINA'S</text>
+<text x="46" y="141" font-size="64" letter-spacing="-3" fill="#fff8fd">Pocket Arcade</text>
+<text x="51" y="195" font-size="23" fill="#dccaff" font-weight="normal">Tiny games for your next coffee break.</text>
+</g>
+<g transform="translate(713 133) rotate(-9)">
+<path d="M-89 7Q-94 -97 -68 -81L-28 -57Q0 -65 29 -57L69 -81Q94 -97 89 7Q94 75 0 75T-89 7Z" fill="url(#fur)" stroke="#201537" stroke-width="7"/>
+<path fill="#ff97be" d="M-72 -35L-71 -65L-44 -49ZM72 -35L71 -65L44 -49Z"/>
+<g fill="#271641"><rect x="-47" y="-12" width="17" height="31" rx="9"/><rect x="30" y="-12" width="17" height="31" rx="9"/></g>
+<path d="M-15 17Q-8 28 0 17Q8 28 15 17" fill="none" stroke="#271641" stroke-width="5" stroke-linecap="round"/>
+<g fill="#ff8ab2"><ellipse rx="12" ry="6" cx="-58" cy="23"/><ellipse rx="12" ry="6" cx="58" cy="23"/></g>
+<use href="#spark" y="-36"/></g>
+<g transform="translate(839 170) rotate(12)">
+<path d="M-46 31V-2A46 46 0 0 1 46 -2V31Q46 48 27 35Q15 53 0 37Q-15 53 -27 35Q-46 48 -46 31Z" fill="#86f5d1" stroke="#201537" stroke-width="6"/>
+<path d="M-18 -8v12m29 -12v12" stroke="#201537" stroke-width="9" stroke-linecap="round"/>
+</g>
+<use href="#spark" x="562" y="82"/><use href="#spark" x="877" y="56"/><use href="#spark" x="606" y="199"/>
+</svg>
