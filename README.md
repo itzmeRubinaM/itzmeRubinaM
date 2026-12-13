@@ -16,6 +16,40 @@ I build interactive web projects and small experiments that make programming con
 
 </div>
 
+## Pocket Arcade
+
+[![Rubina's Pocket Arcade. Play three tiny games](https://raw.githubusercontent.com/itzmeRubinaM/itzmeRubinaM/main/docs/arcade.svg)](https://itzmerubinam.github.io/itzmeRubinaM/)
+
+**[Star Switch](https://itzmerubinam.github.io/itzmeRubinaM/?game=0)** · Light the sky &nbsp; / &nbsp; **[Twin Moons](https://itzmerubinam.github.io/itzmeRubinaM/?game=1)** · Match six pairs &nbsp; / &nbsp; **[Moon Mail](https://itzmerubinam.github.io/itzmeRubinaM/?game=2)** · Slide to the star
+
+A fresh board every day at midnight UTC. Finish a round and copy your score to challenge a friend on the same board. **Follow me on GitHub** if you enjoy small games and creative coding projects.
+
+### Two puzzles you can play right here
+
+**01 · Star Switch** &nbsp; `☆  ☆  ★  ☆  ☆`
+
+Number the stars 1 to 5 from the left. A tap flips a star and its immediate neighbours. Which two taps light all five?
+
+<details><summary>Reveal the two taps</summary>
+
+**2 and 4.** The first tap gives `★ ★ ☆ ☆ ☆`. The next flips the middle star back on and lights the last two.
+
+</details>
+
+**02 · The moon sprite’s missing key**
+
+Only one box tells the truth. Which box holds the key?
+
+| Box A | Box B | Box C |
+| :---: | :---: | :---: |
+| “It’s in B.” | “It’s not in B.” | “It’s not in A.” |
+
+<details><summary>Open the right box</summary>
+
+**Box A.** A and B contradict each other, so one of them must be true. That makes C false. The key has to be in A.
+
+</details>
+
 ## Selected work
 
 | [Portfolio](https://github.com/itzmeRubinaM/Rubina.M-Portfolio) | [NovaAI](https://github.com/itzmeRubinaM/NovaAI) |
